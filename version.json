@@ -1,9 +1,9 @@
 {
-  "version": "1.14.2",
+  "version": "1.14.3",
   "date": "2026-12-11",
-  "file": "Ping-AI-1.14.2-win.zip",
-  "size": 149852507,
-  "sha256": "774d6f3406a8cd9256d92f6a88cf25121dda65b8cc7a23fa28e7bef30f7b4b62",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.2/Ping-AI-1.14.2-win.zip",
-  "notes": "Mise a jour installee par l application, sans telechargement manuel."
+  "file": "Ping-AI-1.14.3-win.zip",
+  "size": 149852503,
+  "sha256": "3fe8878cf195fa4979121a19f674b0f01fd20be7bfd19191262f75b05a53ade2",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.3/Ping-AI-1.14.3-win.zip",
+  "notes": "test"
 }
