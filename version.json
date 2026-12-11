@@ -1,9 +1,9 @@
 {
-  "version": "1.14.2",
+  "version": "1.14.3",
   "date": "2026-12-11",
-  "file": "Ping-AI-1.14.2-win.zip",
-  "size": 150091276,
-  "sha256": "f839515cd40097c7b081f6877b513b3baa0cab600c482f0d18a7de8a2133781b",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.2/Ping-AI-1.14.2-win.zip",
-  "notes": "La mise a jour s'installe toute seule dans l'application. Page Telegram, page WhatsApp, page A propos redessinee."
+  "file": "Ping-AI-1.14.3-win.zip",
+  "size": 150091769,
+  "sha256": "9a35d567111c855992daba4df2f9273417b9da55f76dde95f2e1c0b8bb6696cc",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.3/Ping-AI-1.14.3-win.zip",
+  "notes": "Page WhatsApp : le QR code s'affiche a nouveau."
 }
