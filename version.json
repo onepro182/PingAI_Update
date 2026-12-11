@@ -1,9 +1,9 @@
 {
-  "version": "1.14.3",
+  "version": "1.14.2",
   "date": "2026-12-11",
-  "file": "Ping-AI-1.14.3-win.zip",
-  "size": 149853274,
-  "sha256": "3656f08aa0ae543c2999adb4441d7ca2402ff90968cb038722f7c86482248a07",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.3/Ping-AI-1.14.3-win.zip",
-  "notes": "test temporaire"
+  "file": "Ping-AI-1.14.2-win.zip",
+  "size": 150091276,
+  "sha256": "f839515cd40097c7b081f6877b513b3baa0cab600c482f0d18a7de8a2133781b",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.2/Ping-AI-1.14.2-win.zip",
+  "notes": "La mise a jour s'installe toute seule dans l'application. Page Telegram, page WhatsApp, page A propos redessinee."
 }
