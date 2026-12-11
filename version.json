@@ -1,9 +1,9 @@
 {
-  "version": "1.14.3",
+  "version": "1.14.4",
   "date": "2026-12-11",
-  "file": "Ping-AI-1.14.3-win.zip",
-  "size": 150091769,
-  "sha256": "9a35d567111c855992daba4df2f9273417b9da55f76dde95f2e1c0b8bb6696cc",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.3/Ping-AI-1.14.3-win.zip",
-  "notes": "Page WhatsApp : le QR code s'affiche a nouveau."
+  "file": "Ping-AI-1.14.4-win.zip",
+  "size": 150093199,
+  "sha256": "aec2509bccac2268165432817424e94a74d0ff43f94022336ea21f2e275485f6",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.4/Ping-AI-1.14.4-win.zip",
+  "notes": "Mise a jour corrigee : aucune fenetre, tentatives limitees, retour propre en cas d'echec."
 }
