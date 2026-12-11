@@ -1,9 +1,9 @@
 {
-  "version": "1.14.5",
+  "version": "1.14.4",
   "date": "2026-12-11",
-  "file": "Ping-AI-1.14.5-win.zip",
-  "size": 150093630,
-  "sha256": "4b08c63293c6c156c12d1ccc56855d28c8ad7c5534facf392c10e29fe4b939e6",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.5/Ping-AI-1.14.5-win.zip",
-  "notes": "test"
+  "file": "Ping-AI-1.14.4-win.zip",
+  "size": 150093628,
+  "sha256": "7fc071a310e49bc6924b78d662936e3924503f93f5af80ea24dbf65fcfb798f9",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.4/Ping-AI-1.14.4-win.zip",
+  "notes": "Mise a jour corrigee : aucune fenetre, tentatives limitees, verrou, raison de l'echec affichee."
 }
