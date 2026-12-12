@@ -1,9 +1,9 @@
 {
-  "version": "1.14.15",
+  "version": "1.14.16",
   "date": "2026-12-12",
-  "file": "Ping-AI-1.14.15-win.zip",
-  "size": 150153424,
-  "sha256": "ce71b7b3ad1977bd676b08631b8311dcc103f2591ba6f52eb1c170a7c32c0751",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.15/Ping-AI-1.14.15-win.zip",
-  "notes": "Bouton Reinitialiser la session sur chaque page, nettoyage automatique des sessions cassees par la 1.14.13, journal de mise a jour dans le menu."
+  "file": "Ping-AI-1.14.16-win.zip",
+  "size": 150153734,
+  "sha256": "e64c7b3134358ec13e74cdb121240e5b0d812a94e5b29a3c69a4a694059555fc",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.16/Ping-AI-1.14.16-win.zip",
+  "notes": "Phrase dans la barre quand la page est la connexion Google : si Google refuse, se connecter avec l email et le mot de passe."
 }
