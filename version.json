@@ -1,9 +1,9 @@
 {
-  "version": "1.14.9",
+  "version": "1.14.13",
   "date": "2026-12-12",
-  "file": "Ping-AI-1.14.9-win.zip",
-  "size": 150105943,
-  "sha256": "039100752e8f1de6b4d222a1c5978059b0d5c60dae58f0c5c2692c1468a9f3af",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.9/Ping-AI-1.14.9-win.zip",
-  "notes": "Consensus dans le rail avec sa marque et sa session, licence signee au premier lancement, sessions des agents conservees."
+  "file": "Ping-AI-1.14.13-win.zip",
+  "size": 150152026,
+  "sha256": "a9b6ba58c8630fed87e012efcb5272803e91479dda8c4925bb5554932cc46b30",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.13/Ping-AI-1.14.13-win.zip",
+  "notes": "Section Courrier (ton Gmail et son agent) et Comparer dans le rail. Mise a jour : l'echec de verification est affiche, et la verification se refait quand la fenetre revient au premier plan."
 }
