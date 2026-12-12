@@ -1,9 +1,9 @@
 {
-  "version": "1.14.14",
+  "version": "1.14.15",
   "date": "2026-12-12",
-  "file": "Ping-AI-1.14.14-win.zip",
-  "size": 150152201,
-  "sha256": "06d4dd9268a546a4181f430074a79e50ab8020c8bf832d979e616328d8861b82",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.14/Ping-AI-1.14.14-win.zip",
-  "notes": "Corrige l'affichage de DeepSeek, ChatGPT et Qwen. Section Courrier et Comparer dans le rail."
+  "file": "Ping-AI-1.14.15-win.zip",
+  "size": 150153424,
+  "sha256": "ce71b7b3ad1977bd676b08631b8311dcc103f2591ba6f52eb1c170a7c32c0751",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.15/Ping-AI-1.14.15-win.zip",
+  "notes": "Bouton Reinitialiser la session sur chaque page, nettoyage automatique des sessions cassees par la 1.14.13, journal de mise a jour dans le menu."
 }
