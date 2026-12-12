@@ -1,9 +1,9 @@
 {
-  "version": "1.14.4",
-  "date": "2026-12-11",
-  "file": "Ping-AI-1.14.4-win.zip",
-  "size": 150094505,
-  "sha256": "75d2bb8064033395fbff967d45a8b7c9c75a6f1cc12feae5324c87b4fb3d9558",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.4/Ping-AI-1.14.4-win.zip",
-  "notes": "Correctif mise a jour : fenetre invisible, essais limites, retour arriere propre, une seule instance, raison d echec affichee."
+  "version": "1.14.5",
+  "date": "2026-12-12",
+  "file": "Ping-AI-1.14.5-win.zip",
+  "size": 150096056,
+  "sha256": "65c91fd88175498bb260365963c6ac83358173a607e78dcd5ac7aca91c973dc7",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.5/Ping-AI-1.14.5-win.zip",
+  "notes": "Ajout de Grok (xAI) dans les agents IA."
 }
