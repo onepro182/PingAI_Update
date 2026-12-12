@@ -1,9 +1,9 @@
 {
-  "version": "1.14.13",
+  "version": "1.14.14",
   "date": "2026-12-12",
-  "file": "Ping-AI-1.14.13-win.zip",
-  "size": 150152026,
-  "sha256": "a9b6ba58c8630fed87e012efcb5272803e91479dda8c4925bb5554932cc46b30",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.13/Ping-AI-1.14.13-win.zip",
-  "notes": "Section Courrier (ton Gmail et son agent) et Comparer dans le rail. Mise a jour : l'echec de verification est affiche, et la verification se refait quand la fenetre revient au premier plan."
+  "file": "Ping-AI-1.14.14-win.zip",
+  "size": 150152201,
+  "sha256": "06d4dd9268a546a4181f430074a79e50ab8020c8bf832d979e616328d8861b82",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.14/Ping-AI-1.14.14-win.zip",
+  "notes": "Corrige l'affichage de DeepSeek, ChatGPT et Qwen. Section Courrier et Comparer dans le rail."
 }
