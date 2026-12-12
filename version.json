@@ -1,9 +1,9 @@
 {
-  "version": "1.14.5",
+  "version": "1.14.6",
   "date": "2026-12-12",
-  "file": "Ping-AI-1.14.5-win.zip",
-  "size": 150096056,
-  "sha256": "65c91fd88175498bb260365963c6ac83358173a607e78dcd5ac7aca91c973dc7",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.5/Ping-AI-1.14.5-win.zip",
-  "notes": "Ajout de Grok (xAI) dans les agents IA."
+  "file": "Ping-AI-1.14.6-win.zip",
+  "size": 150096807,
+  "sha256": "ef2c6ab9055f28d3471c4e90738bc5f21caf85d56cbf4d584063ea829ab37ffe",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.6/Ping-AI-1.14.6-win.zip",
+  "notes": "Grok (xAI) dans les agents IA, colonne de gauche plus compacte."
 }
