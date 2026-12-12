@@ -1,9 +1,9 @@
 {
-  "version": "1.14.7",
+  "version": "1.14.9",
   "date": "2026-12-12",
-  "file": "Ping-AI-1.14.7-win.zip",
-  "size": 150098485,
-  "sha256": "f61032764fe329d64124225a949c96f118815f14dbf54e1a76f3333670f3c2aa",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.7/Ping-AI-1.14.7-win.zip",
-  "notes": "Bandeau de mise a jour sur la page, bouton Ouvrir dans le navigateur, colonne compacte, Grok."
+  "file": "Ping-AI-1.14.9-win.zip",
+  "size": 150105943,
+  "sha256": "039100752e8f1de6b4d222a1c5978059b0d5c60dae58f0c5c2692c1468a9f3af",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.9/Ping-AI-1.14.9-win.zip",
+  "notes": "Consensus dans le rail avec sa marque et sa session, licence signee au premier lancement, sessions des agents conservees."
 }
