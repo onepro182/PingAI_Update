@@ -1,9 +1,9 @@
 {
-  "version": "1.14.22",
+  "version": "1.14.23",
   "date": "2026-12-22",
-  "file": "Ping-AI-1.14.22-win.zip",
-  "size": 146184316,
-  "sha256": "d0aad2fdadcf2a92be9013217399696d05f27a5f4665755842db7dc6ccc8333a",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.22/Ping-AI-1.14.22-win.zip",
-  "notes": "Messages quand la fenetre est reduite : la page Telegram ne ralentit plus en arriere-plan, le nombre de non lus passe dans le titre et dans l info-bulle de l icone, la barre des taches clignote, et l application demande une notification Windows. Page Nour : le chat avec l assistant s ouvre directement. Sessions : au demarrage, si une page n a plus de session et que l ancien dossier en a encore une, elle l adopte une seule fois."
+  "file": "Ping-AI-1.14.23-win.zip",
+  "size": 146186224,
+  "sha256": "e92ada22d4480b7a2d0f0ba48f3b996559ff68618e1ea66bec86a55f6220551f",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.23/Ping-AI-1.14.23-win.zip",
+  "notes": "Colonne rangee en groupes : Nour en premier, puis Messagerie (Courrier, Telegram, WhatsApp) et Agents IA, replie par defaut. Panneau Nour : la liste des discussions de Telegram n y apparait plus, il ne reste que la conversation avec l assistant."
 }
