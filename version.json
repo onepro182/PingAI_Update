@@ -1,11 +1,11 @@
 {
-  "version": "1.14.25",
+  "version": "1.14.26",
   "date": "2026-12-22",
-  "file": "Ping-AI-1.14.25-win.zip",
-  "size": 146505332,
-  "sha256": "c616ab1da4c496e1ca9dc91eeed06a65eab2803132c85eac95f0ec85eb70417b",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.25/Ping-AI-1.14.25-win.zip",
-  "notes": "Nouvelle page d accueil, panneau de Nour a gauche, le robot Ping AI anime partout, filets de separation, verrou par code facultatif. Mise a jour legere : seuls les fichiers qui ont change sont telecharges (environ 820 Ko).",
+  "file": "Ping-AI-1.14.26-win.zip",
+  "size": 146505345,
+  "sha256": "ecb4065bf4d7bcc322c92fe289d4745714c9254b57a1a6b944e6c0cd21f0c446",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.26/Ping-AI-1.14.26-win.zip",
+  "notes": "Page d accueil, panneau de Nour a gauche, le robot Ping AI anime partout, filets de separation, verrou par code facultatif. Correctif : le robot de l ecran de verrouillage s affiche. Mise a jour legere : seuls les fichiers qui ont change sont telecharges (environ 820 Ko).",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -20,7 +20,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "6865e8e5ac06e62db2ded0234f17536d7a3fb374539f6a34799874d5f80e7828",
-    "resources/app.asar": "19c93b67ce3e415ac16e448290a216e66ea3143992f917752c1270c7673d68b4",
+    "resources/app.asar": "f9369d4a8229d4e72a2910baaea28ccb59e9855fdc51f95d63b76b89cd172975",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
     "v8_context_snapshot.bin": "eff5a842501b6e12e30e8d5fb8d466d78e6cf09d0c99ff1c9a70ece129de3af2",
@@ -29,12 +29,12 @@
     "vulkan-1.dll": "b812b3b7fdcd1798fe4a5acc9ecaa38499a7e660f936249bd867f022dc973103"
   },
   "patch": {
-    "base": "1.14.24",
-    "size": 840743,
-    "sha256": "9b304a292e8256e55d3fdd14f1b681e373d38703efd5489cf469f1912f16e092",
-    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.25/patch-1.14.24-1.14.25.zip",
+    "base": "1.14.25",
+    "size": 840756,
+    "sha256": "c92d7c4deb4ed4fd200b98751776d5b89337d4cff229cb652deb9b292085f063",
+    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.26/patch-1.14.25-1.14.26.zip",
     "fichiers": {
-      "resources/app.asar": "19c93b67ce3e415ac16e448290a216e66ea3143992f917752c1270c7673d68b4"
+      "resources/app.asar": "f9369d4a8229d4e72a2910baaea28ccb59e9855fdc51f95d63b76b89cd172975"
     }
   }
 }
