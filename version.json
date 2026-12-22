@@ -1,9 +1,9 @@
 {
-  "version": "1.14.46",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.46/Ping-AI-1.14.46-win.zip",
-  "size": 147157259,
-  "sha256": "0b23144bc5abf0e655c53136e218e0b90c3f1b79c37128ff066272d594fa4bde",
-  "notes": "Le robot de Nour joue le nouveau message enregistre, et l ancien est retire du paquet. Connexion par une vraie fenetre Chrome sur le panneau pour ChatGPT, Claude, DeepSeek, Qwen, Grok et Consensus. Role cache derriere cinq clics sur A propos. Visage : camera, etat et date. Verrouillage : trois essais puis quinze minutes.",
+  "version": "1.14.48",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/Ping-AI-1.14.48-win.zip",
+  "size": 147157423,
+  "sha256": "5a5d0baa7796f29b3bc01490421aa8ff87abf0a7c914f4f8b4cd91a00194bf97",
+  "notes": "Menu d une page : l entree de connexion par Chrome apparait selon la page affichee, et Ouvrir dans le navigateur ouvre la page du site et non l adresse de l essai Google. Nouveau message du robot. Verrouillage 3 essais puis 15 minutes. Visage avec camera. Role cache.",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -18,7 +18,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-    "resources/app.asar": "21a4b1f55abb34b433a195309eaa679697c9e0e6f6b021621d1a7d03acc41207",
+    "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -30,48 +30,57 @@
   "patchs": {
     "1.14.31": {
       "base": "1.14.31",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.46/patch-1.14.31-1.14.46.zip",
-      "size": 919480,
-      "sha256": "118db68730cdde6e9c6b659f3cc1c5df3bbdb46595676a85b174c043817caf1f",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/patch-1.14.31-1.14.48.zip",
+      "size": 919656,
+      "sha256": "2937db7ea9de3ca3e027f8d765c6c8c6e71c916463814983b06551b880c041ce",
       "fichiers": {
-        "resources/app.asar": "21a4b1f55abb34b433a195309eaa679697c9e0e6f6b021621d1a7d03acc41207",
+        "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.39": {
       "base": "1.14.39",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.46/patch-1.14.39-1.14.46.zip",
-      "size": 919220,
-      "sha256": "a415bfd7cf81fd633245e18a89e0d448b42f6ff2f46625b99e9f0745e9c5b810",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/patch-1.14.39-1.14.48.zip",
+      "size": 919396,
+      "sha256": "9de6aaf471389764f596af7ab2973f7ff8d3f6df85c443937ba4ea7a977e555d",
       "fichiers": {
-        "resources/app.asar": "21a4b1f55abb34b433a195309eaa679697c9e0e6f6b021621d1a7d03acc41207"
+        "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87"
       }
     },
     "1.14.42": {
       "base": "1.14.42",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.46/patch-1.14.42-1.14.46.zip",
-      "size": 919220,
-      "sha256": "fb97287fba5af54fff83ad0b5e39d0804c56a58ecf728cfb3a5a6958c2cba7ae",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/patch-1.14.42-1.14.48.zip",
+      "size": 919396,
+      "sha256": "e2aa627c6952796604185c91904d6441635d54e55ec03931766ce40673157b2d",
       "fichiers": {
-        "resources/app.asar": "21a4b1f55abb34b433a195309eaa679697c9e0e6f6b021621d1a7d03acc41207"
+        "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87"
       }
     },
     "1.14.44": {
       "base": "1.14.44",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.46/patch-1.14.44-1.14.46.zip",
-      "size": 919220,
-      "sha256": "6af79f66938138ea89f9ec2e2b6fdb6b8426aff839ae775923d7bbddb3217686",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/patch-1.14.44-1.14.48.zip",
+      "size": 919396,
+      "sha256": "b2024bf91a751bd0c4dfd10d444f31424f6367ae1be85fa7eede81af7cd9b903",
       "fichiers": {
-        "resources/app.asar": "21a4b1f55abb34b433a195309eaa679697c9e0e6f6b021621d1a7d03acc41207"
+        "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87"
       }
     },
     "1.14.45": {
       "base": "1.14.45",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.46/patch-1.14.45-1.14.46.zip",
-      "size": 919220,
-      "sha256": "6af79f66938138ea89f9ec2e2b6fdb6b8426aff839ae775923d7bbddb3217686",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/patch-1.14.45-1.14.48.zip",
+      "size": 919396,
+      "sha256": "b0ce3e7edeee513579f6a5091b71a13ea86c4dd6ac5a8c91d595bfe805cb391a",
       "fichiers": {
-        "resources/app.asar": "21a4b1f55abb34b433a195309eaa679697c9e0e6f6b021621d1a7d03acc41207"
+        "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87"
+      }
+    },
+    "1.14.46": {
+      "base": "1.14.46",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.48/patch-1.14.46-1.14.48.zip",
+      "size": 919396,
+      "sha256": "b0e266a236ec953677c7cf517dfaddd53723e307972cafb562ad00f058198f86",
+      "fichiers": {
+        "resources/app.asar": "6c8bf707b83e3ea604484c133c1d51653d039e1de634202f2dca1dbc66defa87"
       }
     }
   }
