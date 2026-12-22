@@ -1,8 +1,8 @@
 {
   "version": "1.14.57",
   "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.57/Ping-AI-1.14.57-win.zip",
-  "size": 147165853,
-  "sha256": "b67b548951e6a2ee7de82b675f6a71e37ff6fe535616fdd0f04063adae01dbb9",
+  "size": 147166760,
+  "sha256": "5b57ad1d288d6b313ba6c1103b7dbc2d54cf3813d5eb9abfadbc02f622efc109",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -17,7 +17,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-    "resources/app.asar": "34311e303d24c25a0fd55488d9167b48b398bf20af5969822ea32b568cf377a5",
+    "resources/app.asar": "5331b0d49de8d0009832efed8d7bfe6ea99195129baf3cc5eab5c0bfdb804283",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -29,8 +29,8 @@
   "patchs": {
     "1.14.53": {
       "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.57/patch-1.14.53-1.14.57.zip",
-      "size": 927776,
-      "sha256": "4d8f6ebc41c910e169ea3cbc9f1e5863b211955fbc0603c3ca1c6e7b40ad4024",
+      "size": 928698,
+      "sha256": "d66ea5e84048f593631840c8ff3fc46627902116679b9a0bd92788064f184595",
       "fichiers": {
         "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
         "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -45,7 +45,7 @@
         "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
         "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
         "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-        "resources/app.asar": "34311e303d24c25a0fd55488d9167b48b398bf20af5969822ea32b568cf377a5",
+        "resources/app.asar": "5331b0d49de8d0009832efed8d7bfe6ea99195129baf3cc5eab5c0bfdb804283",
         "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
         "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -57,8 +57,8 @@
     },
     "1.14.54": {
       "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.57/patch-1.14.54-1.14.57.zip",
-      "size": 927776,
-      "sha256": "3478b00007e2bf022c4bd36ccb81d8b60c61a4afc0422aa3a21a4c8d00ae9e4f",
+      "size": 928698,
+      "sha256": "5d6e354b120c5538f363782e226755feb2e98cedb86d380d9fbe4733e51d0218",
       "fichiers": {
         "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
         "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -73,7 +73,7 @@
         "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
         "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
         "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-        "resources/app.asar": "34311e303d24c25a0fd55488d9167b48b398bf20af5969822ea32b568cf377a5",
+        "resources/app.asar": "5331b0d49de8d0009832efed8d7bfe6ea99195129baf3cc5eab5c0bfdb804283",
         "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
         "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -85,8 +85,8 @@
     },
     "1.14.55": {
       "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.57/patch-1.14.55-1.14.57.zip",
-      "size": 927776,
-      "sha256": "8de6002c7506c5a6ed47b9da75fcfa96e369460b47ec786817167bcc686884b6",
+      "size": 928698,
+      "sha256": "0131cf3c349bcdbc36b424539ab0121b11cbfe0b47d187ccc9285d97ad7870ba",
       "fichiers": {
         "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
         "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -101,7 +101,7 @@
         "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
         "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
         "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-        "resources/app.asar": "34311e303d24c25a0fd55488d9167b48b398bf20af5969822ea32b568cf377a5",
+        "resources/app.asar": "5331b0d49de8d0009832efed8d7bfe6ea99195129baf3cc5eab5c0bfdb804283",
         "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
         "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -113,8 +113,8 @@
     },
     "1.14.56": {
       "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.57/patch-1.14.56-1.14.57.zip",
-      "size": 927776,
-      "sha256": "3fb9a22ec69146e679b16901441b65b12428b2ab5335996ff3f231d228f34fb6",
+      "size": 928698,
+      "sha256": "b4b962825c677dab393b441c1209c2f91655f0929751f4290f0b884b3f02f6bd",
       "fichiers": {
         "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
         "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -129,7 +129,7 @@
         "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
         "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
         "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-        "resources/app.asar": "34311e303d24c25a0fd55488d9167b48b398bf20af5969822ea32b568cf377a5",
+        "resources/app.asar": "5331b0d49de8d0009832efed8d7bfe6ea99195129baf3cc5eab5c0bfdb804283",
         "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
         "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
