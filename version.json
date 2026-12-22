@@ -1,11 +1,11 @@
 {
-  "version": "1.14.39",
+  "version": "1.14.42",
   "date": "2026-12-22",
-  "file": "Ping-AI-1.14.39-win.zip",
-  "size": 146564796,
-  "sha256": "4d0036da075c60a5f64ffd2d03853159ed183b80697c2039272e9a38e23dd29a",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.39/Ping-AI-1.14.39-win.zip",
-  "notes": "Connexion Google : l application envoie la signature Chrome a Google et note dans son journal quel parcours Google repond (GlifWebSignIn = normal, WebLiteSignIn = navigateur non pris en charge). Correctif de l archive complete et pages Role et Activation incluses.",
+  "file": "Ping-AI-1.14.42-win.zip",
+  "size": 146567397,
+  "sha256": "259c7a29e8ec02c7ab2aeef00e0c2aca37b46a0ad828d38f5c67bff4e409d345",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.42/Ping-AI-1.14.42-win.zip",
+  "notes": "Mise a jour legere garantie : le fichier de version propose maintenant un paquet partiel par version de depart, donc un poste reste sur une ancienne version ne telecharge plus les 146 Mo. Connexion Google : signature Chrome envoyee a Google et journal du parcours. Pages Role et Activation.",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -20,7 +20,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-    "resources/app.asar": "6af5dd0a68f38ce5d0618de3954dd4cd3f58ea8d5b50746c31368ceeb8292b63",
+    "resources/app.asar": "17c7cf06e51a980aa7b306bc7ca6696546e657dfe2be5f6ff1a1714e6b9ffb76",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -31,12 +31,30 @@
   },
   "patch": {
     "base": "1.14.31",
-    "size": 899511,
-    "sha256": "0638673bf08192fef61bd71ca71be00b4041c00917b26104300e18ac01a9b76b",
-    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.39/patch-1.14.31-1.14.39.zip",
+    "size": 902112,
+    "sha256": "e7de1205de7c6a541bdcec07f19b04dcfe30c5d3543bac0378cfd0b9786a879f",
     "fichiers": {
-      "resources/app.asar": "6af5dd0a68f38ce5d0618de3954dd4cd3f58ea8d5b50746c31368ceeb8292b63",
+      "resources/app.asar": "17c7cf06e51a980aa7b306bc7ca6696546e657dfe2be5f6ff1a1714e6b9ffb76",
       "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
+    }
+  },
+  "patchs": {
+    "1.14.31": {
+      "base": "1.14.31",
+      "size": 902112,
+      "sha256": "e7de1205de7c6a541bdcec07f19b04dcfe30c5d3543bac0378cfd0b9786a879f",
+      "fichiers": {
+        "resources/app.asar": "17c7cf06e51a980aa7b306bc7ca6696546e657dfe2be5f6ff1a1714e6b9ffb76",
+        "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
+      }
+    },
+    "1.14.39": {
+      "base": "1.14.39",
+      "size": 901852,
+      "sha256": "5470a720393ab56d09fc0a1d3aa9f67f2135bad92c6f88f84546e5617a1f7467",
+      "fichiers": {
+        "resources/app.asar": "17c7cf06e51a980aa7b306bc7ca6696546e657dfe2be5f6ff1a1714e6b9ffb76"
+      }
     }
   }
 }
