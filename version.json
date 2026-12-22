@@ -1,13 +1,13 @@
 {
-  "version": "1.14.43",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.43/Ping-AI-1.14.43-win.zip",
-  "size": 147159426,
-  "sha256": "d2a91d8164284aa743db628808507b645862587e7c163169666d4a52143262e2",
-  "notes": "Paramètres : le logo devient le robot animé, comme l icône de l application. Page Nour sans bulle de salutation. Signature Google identique dans la fenêtre et dans les en-têtes. Mise à jour partielle réparée.",
+  "version": "1.14.45",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.45/Ping-AI-1.14.45-win.zip",
+  "size": 147162659,
+  "sha256": "c17e0211e4fb2584c0487c73f582a403a1e2fc126fec9257459ddc9d89042aa6",
+  "notes": "Connexion par une vraie fenetre Chrome (Edge seulement si Chrome absent), ouverte exactement sur le panneau, session copiee pour ChatGPT, Claude, DeepSeek, Qwen, Grok et Consensus ; aucune session Google copiee. Role cache derriere cinq clics sur A propos. Visage : camera, etat et date. Verrouillage : trois essais puis quinze minutes, points animes, robot plus grand.",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
-    "Ping AI.exe": "42f551d53d9f860d8823ce9e64e09749a98f358264d4fbe13703564852d60f51",
+    "Ping AI.exe": "0bc81ea6c1109d1a3911f83012d6c521c17d37f90cfe4d7de49af9eedda885b0",
     "chrome_100_percent.pak": "d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5",
     "chrome_200_percent.pak": "0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f",
     "d3dcompiler_47.dll": "f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56",
@@ -18,7 +18,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-    "resources/app.asar": "43e818b8ebf120320134e0ed6269d0cd071b559923294a27d3e83f27715c1a14",
+    "resources/app.asar": "def51345c79ef2f9d7bd2edff050cb513bd671015ffa3dfacb25a4d611c14da0",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -30,30 +30,39 @@
   "patchs": {
     "1.14.31": {
       "base": "1.14.31",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.43/patch-1.14.31-1.14.43.zip",
-      "size": 921615,
-      "sha256": "419c737cab7074a29880d1b2bb9ab975938ff12309570f5ff0f226685cb75fae",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.45/patch-1.14.31-1.14.45.zip",
+      "size": 924854,
+      "sha256": "f4241c0b977d7b94deddb257fd77b90903973d09419a4338d4da129162ecf909",
       "fichiers": {
-        "resources/app.asar": "43e818b8ebf120320134e0ed6269d0cd071b559923294a27d3e83f27715c1a14",
+        "resources/app.asar": "def51345c79ef2f9d7bd2edff050cb513bd671015ffa3dfacb25a4d611c14da0",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.39": {
       "base": "1.14.39",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.43/patch-1.14.39-1.14.43.zip",
-      "size": 921355,
-      "sha256": "6cc1e71545b4dc324127cf25152553ca2b74254b0fb31cf8513591e2316d3fd6",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.45/patch-1.14.39-1.14.45.zip",
+      "size": 924594,
+      "sha256": "ab408315e6810dfc0374cdc5a77f043466386520fed6e5a2f3509d49fd49c572",
       "fichiers": {
-        "resources/app.asar": "43e818b8ebf120320134e0ed6269d0cd071b559923294a27d3e83f27715c1a14"
+        "resources/app.asar": "def51345c79ef2f9d7bd2edff050cb513bd671015ffa3dfacb25a4d611c14da0"
       }
     },
     "1.14.42": {
       "base": "1.14.42",
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.43/patch-1.14.42-1.14.43.zip",
-      "size": 921355,
-      "sha256": "b8a22358182a7c4edfacef62feed3f6dc12b5edf01943e8394c778d5f17bf49d",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.45/patch-1.14.42-1.14.45.zip",
+      "size": 924594,
+      "sha256": "6e6ba146c8b3c573d0cfcfea74b1cb69b3484b5cca5ae2934c536274f637f0e8",
       "fichiers": {
-        "resources/app.asar": "43e818b8ebf120320134e0ed6269d0cd071b559923294a27d3e83f27715c1a14"
+        "resources/app.asar": "def51345c79ef2f9d7bd2edff050cb513bd671015ffa3dfacb25a4d611c14da0"
+      }
+    },
+    "1.14.44": {
+      "base": "1.14.44",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.45/patch-1.14.44-1.14.45.zip",
+      "size": 924594,
+      "sha256": "73345e4903f4291bca10f542b4bf08414a16f1e1a40cede33986bbfa233494b9",
+      "fichiers": {
+        "resources/app.asar": "def51345c79ef2f9d7bd2edff050cb513bd671015ffa3dfacb25a4d611c14da0"
       }
     }
   }
