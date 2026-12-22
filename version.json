@@ -1,11 +1,11 @@
 {
-  "version": "1.14.33",
+  "version": "1.14.34",
   "date": "2026-12-22",
-  "file": "Ping-AI-1.14.33-win.zip",
-  "size": 146561116,
-  "sha256": "173837568d214fffd8599fb66cd5c87cf103e614b3bc3dca51818c9abd4ac28c",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.33/Ping-AI-1.14.33-win.zip",
-  "notes": "Nouvelle page Role dans Parametres : on y ecrit qui est l assistante et ce qu elle peut traiter, avec sa phrase de refus. Le reglage reste sur l ordinateur et survit aux mises a jour. Les animations sont reglees par Ping AI (Anime / Reduit) et le bloc de mise a jour n affiche plus de boutons en double.",
+  "file": "Ping-AI-1.14.34-win.zip",
+  "size": 146562605,
+  "sha256": "bbbe14d4f90ccdaef606313e681e87c2f50df0d12ae60d7f8f463a12cee06765",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.34/Ping-AI-1.14.34-win.zip",
+  "notes": "Nouvelle page Activation dans Parametres : numero Telegram du client, code d activation verifie hors ligne, plan ou limite. Nouvelle page Role : qui est l assistante, son domaine, sa phrase de refus. Les deux reglages restent sur l ordinateur et survivent aux mises a jour.",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -20,7 +20,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-    "resources/app.asar": "080621743d507a1288045c851b889a58db0340f5cea24200876e83cb14f5e09f",
+    "resources/app.asar": "c0b5deae0d6a5e8e8c43cd216ecf5c372452e15cde86ac548e828e6274dc63ec",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
@@ -30,13 +30,12 @@
     "vulkan-1.dll": "b812b3b7fdcd1798fe4a5acc9ecaa38499a7e660f936249bd867f022dc973103"
   },
   "patch": {
-    "base": "1.14.32",
-    "size": 896343,
-    "sha256": "cbecde06db22ab7b046ba58fb77b5c8847111aa3fe41cad9b51c98d642d86cd5",
-    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.33/patch-1.14.32-1.14.33.zip",
+    "base": "1.14.33",
+    "size": 897572,
+    "sha256": "3bde0808e93c8b603100a496a4bf5cf3aa376c459c8a086fbff0d5a43e1a0a54",
+    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.34/patch-1.14.33-1.14.34.zip",
     "fichiers": {
-      "resources/app.asar": "080621743d507a1288045c851b889a58db0340f5cea24200876e83cb14f5e09f",
-      "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
+      "resources/app.asar": "c0b5deae0d6a5e8e8c43cd216ecf5c372452e15cde86ac548e828e6274dc63ec"
     }
   }
 }
