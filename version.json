@@ -1,9 +1,41 @@
 {
-  "version": "1.14.23",
+  "version": "1.14.24",
   "date": "2026-12-22",
-  "file": "Ping-AI-1.14.23-win.zip",
-  "size": 146186224,
-  "sha256": "e92ada22d4480b7a2d0f0ba48f3b996559ff68618e1ea66bec86a55f6220551f",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.23/Ping-AI-1.14.23-win.zip",
-  "notes": "Colonne rangee en groupes : Nour en premier, puis Messagerie (Courrier, Telegram, WhatsApp) et Agents IA, replie par defaut. Panneau Nour : la liste des discussions de Telegram n y apparait plus, il ne reste que la conversation avec l assistant."
+  "file": "Ping-AI-1.14.24-win.zip",
+  "size": 146189817,
+  "sha256": "74abb4a66670a41a36c1ff836b1f4d5f0f2b2291d9f75c1a6db8cfcb444c64d7",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.24/Ping-AI-1.14.24-win.zip",
+  "notes": "Mise a jour legere : l application ne telecharge plus que les fichiers qui ont change, les applique, verifie chaque empreinte et revient en arriere si un fichier ne correspond pas.",
+  "fichiers": {
+    "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
+    "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
+    "Ping AI.exe": "42f551d53d9f860d8823ce9e64e09749a98f358264d4fbe13703564852d60f51",
+    "chrome_100_percent.pak": "d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5",
+    "chrome_200_percent.pak": "0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f",
+    "d3dcompiler_47.dll": "f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56",
+    "dxcompiler.dll": "ddd950a5519b7f1224b3e3c90ebf880ba69441678e4e41e58e66ab52a9402343",
+    "electron_wer.dll": "9abf7c284efb1641dc2fc79ffb26058d3b7ae7947c619b3faead9cc1f9c30a76",
+    "ffmpeg.dll": "4dd4b5d353bd7e9e52b3f8fb14e5e3b3bf3671f24b5f1481cd2c784e4dc300c9",
+    "icudtl.dat": "e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2",
+    "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
+    "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
+    "maj-appliqueur.js": "6865e8e5ac06e62db2ded0234f17536d7a3fb374539f6a34799874d5f80e7828",
+    "resources/app.asar": "6aaa578b481f6dfe4f1fc919e96040a23cc112de854747561e9190c8480cf923",
+    "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
+    "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
+    "v8_context_snapshot.bin": "eff5a842501b6e12e30e8d5fb8d466d78e6cf09d0c99ff1c9a70ece129de3af2",
+    "vk_swiftshader.dll": "247a86207d34dd9b1b6a2e2a5e69f29941e4ed484a5aaaefd526c9562e572d0e",
+    "vk_swiftshader_icd.json": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9",
+    "vulkan-1.dll": "b812b3b7fdcd1798fe4a5acc9ecaa38499a7e660f936249bd867f022dc973103"
+  },
+  "patch": {
+    "base": "1.14.23",
+    "size": 526990,
+    "sha256": "0480006dce82fa7024d2cb4d2ee86e7a37a9fff917f4563010534dc671098371",
+    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.24/patch-1.14.23-1.14.24.zip",
+    "fichiers": {
+      "maj-appliqueur.js": "6865e8e5ac06e62db2ded0234f17536d7a3fb374539f6a34799874d5f80e7828",
+      "resources/app.asar": "6aaa578b481f6dfe4f1fc919e96040a23cc112de854747561e9190c8480cf923"
+    }
+  }
 }
