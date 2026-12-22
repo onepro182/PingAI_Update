@@ -1,11 +1,11 @@
 {
-  "version": "1.14.29",
+  "version": "1.14.30",
   "date": "2026-12-22",
-  "file": "Ping-AI-1.14.29-win.zip",
-  "size": 146559672,
-  "sha256": "3e556ad469a65aaa4303c6be369ccd5e08f9fdf288c516983238e3b302219438",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.29/Ping-AI-1.14.29-win.zip",
-  "notes": "Le panneau de Nour porte son nom, anime, avec une petite rose doree ; la version passe discretement en bas. Le robot est vivant en permanence (flottement, balancement, clignement, lueur de poitrine) et il salue quand on clique : bulle avec les mots de Nour et sa voix enregistree. Inclut le correctif de mise a jour de 1.14.28.",
+  "file": "Ping-AI-1.14.30-win.zip",
+  "size": 146558297,
+  "sha256": "22ff55cae7fca9f47aeab4da0c8abd348e7963b13cc2341b2db01ba0341a83ba",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.30/Ping-AI-1.14.30-win.zip",
+  "notes": "Le robot bouge en permanence, sans survol : le survol n ajoute plus que la lueur. Le salut de Nour s affiche maintenant dans son ecriture latine, avec le nouvel enregistrement de sa voix.",
   "fichiers": {
     "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
     "LICENSES.chromium.html": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
@@ -20,7 +20,7 @@
     "locales/en-US.pak": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
     "locales/fr.pak": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
     "maj-appliqueur.js": "ef1427d333d69958720c80c9d4b92090c3b0642a4c01bd92853607eeb9298997",
-    "resources/app.asar": "9011c1cc72f8392b139fa9c9747c13a1adfc9ccbc023c7c68b354d328166a22c",
+    "resources/app.asar": "5187091134680f2819a325e43796e649b02b5324918e263372dff29760b73989",
     "resources.pak": "6e6cf7bf010c2fe2654f36f85599bd2ffeb242e023469d30f5f40a8b5eafda48",
     "snapshot_blob.bin": "ea98850e01986a2f2513ab1ce87b46b8904b30b2cfe7168a43f154535146af08",
     "v8_context_snapshot.bin": "eff5a842501b6e12e30e8d5fb8d466d78e6cf09d0c99ff1c9a70ece129de3af2",
@@ -29,12 +29,12 @@
     "vulkan-1.dll": "b812b3b7fdcd1798fe4a5acc9ecaa38499a7e660f936249bd867f022dc973103"
   },
   "patch": {
-    "base": "1.14.28",
-    "size": 894899,
-    "sha256": "7e96b85c575563d8b9bb71827241e2ddfd904dc2509b40524ea091d691e14bcf",
-    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.29/patch-1.14.28-1.14.29.zip",
+    "base": "1.14.29",
+    "size": 893524,
+    "sha256": "58c4456dc3c7aed91dae47940ae466c06f3d3b822d6de11fb12c64dea1782ca0",
+    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.30/patch-1.14.29-1.14.30.zip",
     "fichiers": {
-      "resources/app.asar": "9011c1cc72f8392b139fa9c9747c13a1adfc9ccbc023c7c68b354d328166a22c"
+      "resources/app.asar": "5187091134680f2819a325e43796e649b02b5324918e263372dff29760b73989"
     }
   }
 }
