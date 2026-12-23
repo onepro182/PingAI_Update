@@ -1,16 +1,16 @@
 {
-  "version": "1.14.82",
-  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/Ping-AI-1.14.82-win.zip",
-  "size": 146674136,
-  "sha256": "a585add29c1c7e5577bb2f8c84bb30d7f91f7452f6e6afed1bfd272a4423a010",
-  "notes": "Connexion : l application reprend d abord la session deja ouverte dans ton Chrome (son profil, ses mots de passe), sans fenetre ni rien a taper ; si elle n y est pas, le pont Chrome reste la. Parametres > Agents IA : chaque agent a un bouton Navigateur qui ouvre son site dans ton Chrome, et Se connecter cherche la session avant de proposer la connexion. Reinitialiser la session reste en bas de la carte, en discret.",
+  "version": "1.14.83",
+  "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/Ping-AI-1.14.83-win.zip",
+  "size": 146675096,
+  "sha256": "459cda80736e4ae205b1211b32f42829c8240a832cd85ce3e1c5258829cf7f9a",
+  "notes": "Administration : la cle de signature est verifiee avant de signer, avec un message clair au lieu du charabia d OpenSSL ; le bouton Retirer d un moteur retire vraiment et demande confirmation ; chaque code du registre a un bouton Voir le code qui affiche le code entier et l identifiant du PC, avec Copier.",
   "noyau": {
-    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-    "size": 951575,
-    "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+    "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+    "size": 952535,
+    "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
     "moteur": "549875a899a4a61567b3c272880ad9802ae324ebb80793a8bfefc6b166c410a9",
     "fichiers": {
-      "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+      "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
       "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
       "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
     },
@@ -18,621 +18,631 @@
   },
   "patchs": {
     "1.14.20": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.21": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.22": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.23": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.24": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.25": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.26": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.27": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.28": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.29": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.30": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.31": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.32": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.33": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.34": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.35": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.36": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.37": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.38": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.39": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.40": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.41": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.42": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.43": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.44": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.45": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.46": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.47": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.48": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.49": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.50": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.51": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.52": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.53": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.54": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.55": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.56": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.57": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.58": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.59": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.60": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.61": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.62": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.63": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.64": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.65": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.66": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.67": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.68": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.69": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.70": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.71": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.72": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.73": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.74": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.75": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.76": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.77": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.78": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.79": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.80": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
     },
     "1.14.81": {
-      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.82/noyau-1.14.82.zip",
-      "size": 951575,
-      "sha256": "d0efb9de57d426e57506e2b4cabe91fb26f40b23b088cb4c92c228f8f3b5c043",
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
       "fichiers": {
-        "resources/app.asar": "064df61596956e858e9ab3f87986e6c2ab41570426474d85bbfe43a11e1419f7",
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
+        "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
+        "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
+      }
+    },
+    "1.14.82": {
+      "url": "https://github.com/onepro182/PingAI_Update/releases/download/v1.14.83/noyau-1.14.83.zip",
+      "size": 952535,
+      "sha256": "2f4bb4426b83a4097d00af93b4946c46734f9476d42fefe5333fa463b0b881eb",
+      "fichiers": {
+        "resources/app.asar": "e1016c9eb46fe7083d50de82582da8c8cf4104aef26dbbfcf911beff3e11d4ec",
         "maj-appliqueur.js": "ab491af4d2276cd52fe5101b86cc5ad13ffbd5956b5d75f2020e0f8c8bc63204",
         "role-defaut.json": "445cfec125b735194d4265adf7fd7a408a2b88da2f99af5ac409ec11e3194d43"
       }
